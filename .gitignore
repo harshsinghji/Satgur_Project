@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+.cache/
+
+# local environment files
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Supabase local artifacts
+.supabase/
+
+# editor settings (local to your machine)
+.cursor/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
